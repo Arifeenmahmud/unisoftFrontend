@@ -1,0 +1,23 @@
+<h2>Loan List</h2>
+
+<table border="1" cellpadding="8">
+  <tr>
+    <th>ID</th>
+    <th>Customer</th>
+    <th>Principal</th>
+    <th>Status</th>
+    <th>Action</th>
+  </tr>
+
+  <tr *ngFor="let loan of loans">
+    <td>{{ loan.id }}</td>
+    <td>{{ loan.customerName }}</td>
+    <td>{{ loan.principalAmount }}</td>
+    <td>{{ loan.status }}</td>
+    <td>
+      <button (click)="viewSummary(loan.id)">
+        View
+      </button>
+    </td>
+  </tr>
+</table>

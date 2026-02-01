@@ -1,0 +1,11 @@
+<h2>Loan Summary</h2>
+
+<div *ngIf="summary">
+  <p><b>Customer:</b> {{ summary.loan.customerName }}</p>
+  <p><b>Total Expected:</b> {{ summary.loan.totalExpectedAmount }}</p>
+  <p><b>Total Paid:</b> {{ summary.totalPaid }}</p>
+  <p><b>Remaining:</b> {{ summary.remainingBalance }}</p>
+  <p><b>Status:</b> {{ summary.status }}</p>
+</div>
+
+<a routerLink="/loans">⬅ Back to list</a>
